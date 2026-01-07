@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 4: Layout dengan CSS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Pemrograman Web</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#materi">Materi</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <h1 class="mb-4">PERTEMUAN 4: SISTEM MANAJEMEN DATABASE</h1>
+
+            <h2>A. KONSEP DASAR SISTEM</h2>
+            <p>Pada pertemuan ini akan dijelaskan mengenai pengertian database, media dan sistem penyimpanan data, sistem pengolahan data, dan organisasi database. Anda harus mampu:</p>
+            <ol>
+                <li>Definisi database</li>
+                <li>Media dan sistem penyimpanan data</li>
+                <li>Sistem pengolahan data</li>
+                <li>Organisasi database</li>
+            </ol>
+
+            <h2>B. URAIAN MATERI</h2>
+
+            <h3>1. Definisi Database</h3>
+            <p>Database (basis data) adalah kumpulan data yang saling terkait dan disimpan secara terorganisir untuk melayani berbagai aplikasi, meminimalkan redundansi, dan mendukung pemulihan serta pengaksesan yang efisien. Sejarah database dimulai pada tahun 1960-an dengan pengembangan sistem manajemen basis data (DBMS) pertama oleh Charles W. Bachman, dan mengalami perkembangan penting pada 1970-an melalui model relasional Edgar F. Codd.</p>
+
+            <h4>a. Karakteristik Database</h4>
+            <ul>
+                <li>Integrasi data: data disimpan secara terpusat dan saling berhubungan.</li>
+                <li>Redundansi minimal: upaya mengurangi duplikasi data.</li>
+                <li>Kontrol akses dan keamanan: hak akses dan autentikasi.</li>
+                <li>Kemandirian data: data dapat diakses oleh berbagai aplikasi tanpa perubahan struktur.</li>
+            </ul>
+
+            <h4>b. Kelebihan dan Kekurangan</h4>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Kelebihan</h5>
+                    <ol>
+                        <li>Meningkatkan akses dan respons data melalui bahasa kueri.</li>
+                        <li>Meningkatkan keamanan data dengan kontrol akses.</li>
+                        <li>Memungkinkan analisis dan integrasi data antar modul.</li>
+                        <li>Memfasilitasi penggunaan data bersama (concurrent access).</li>
+                        <li>Mendukung kemandirian data antar aplikasi.</li>
+                    </ol>
+                </div>
+                <div class="col-md-6">
+                    <h5>Kekurangan</h5>
+                    <ol>
+                        <li>Biaya tinggi: pembelian, pemeliharaan perangkat keras dan perangkat lunak.</li>
+                        <li>Kompleksitas: memerlukan keahlian perancang dan DBA.</li>
+                        <li>Biaya konversi: migrasi dari sistem lama ke DBMS memerlukan biaya dan pelatihan.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <hr>
+
+            <h3>2. Media dan Sistem Penyimpanan Data</h3>
+            <p>Data disimpan pada berbagai media: tape magnetik (sequential), disk magnetik (direct access), dan optical media (CD/DVD). DBMS (Database Management System) adalah perangkat lunak yang mengelola database: membuat, mengubah, menyimpan, dan mengambil data. Administrator basis data (DBA) bertanggung jawab atas pengaturan dan keamanan database.</p>
+
+            <h4>a. Penyimpanan Sekunder</h4>
+            <p>Penyimpanan sekunder meliputi media yang menyimpan data secara persisten seperti hard disk, SSD, tape, dan CD. Sequential storage menulis/baca data secara urut (contoh: tape), sedangkan direct access memungkinkan akses acak ke record (contoh: hard disk, SSD).</p>
+
+            <hr>
+
+            <h3>3. Interaksi Penyimpanan Sekunder Melalui Pemrosesan</h3>
+            <p>Terdapat dua model utama pemrosesan data:</p>
+            <ul>
+                <li><strong>Batch processing:</strong> Mengumpulkan transaksi dan memprosesnya sekaligus pada waktu tertentu. Cocok untuk proses yang tidak memerlukan data real-time.</li>
+                <li><strong>Online/Real-time processing:</strong> Memproses transaksi satu per satu dan segera diperbarui pada database sehingga informasi selalu up-to-date. Digunakan pada sistem transaksi (e.g., sistem perbankan).</li>
+            </ul>
+
+            <p>Integrasi logis menggabungkan catatan yang terdistribusi secara fisik menjadi representasi data yang konsisten. Teknik seperti indeks, file invers, dan struktur daftar terkait membantu akses cepat dan penggabungan data.</p>
+
+            <hr>
+
+            <h3>4. Sistem Pengolahan Data</h3>
+            <p>DBMS adalah perangkat lunak yang mengelola data dan menjaga integritas antar tabel/file. Contoh DBMS: MySQL, PostgreSQL, Oracle, Microsoft SQL Server, dan Microsoft Access untuk PC.</p>
+
+            <h4>a. Langkah Pembuatan Database</h4>
+            <ol>
+                <li><strong>Identifikasi kebutuhan data:</strong> Tentukan informasi yang perlu disimpan terkait proses bisnis.</li>
+                <li><strong>Deskripsi data:</strong> Buat kamus data (data dictionary) yang menjelaskan elemen data dan relasinya.</li>
+                <li><strong>Pengisian data:</strong> Masukkan data ke DBMS melalui antarmuka, impor file, atau input manual.</li>
+            </ol>
+
+            <h4>b. Akses dan Query</h4>
+            <p>Pengguna atau aplikasi mengambil data menggunakan bahasa kueri (mis. SQL). Query memungkinkan pengambilan, penyaringan, penggabungan, dan pengolahan data sesuai kebutuhan laporan atau analisis.</p>
+
+            <hr>
+
+            <h3>5. Organisasi Database</h3>
+            <p>Organisasi data mencakup struktur level seperti: sistem basis data &gt; basis data &gt; file/tabel &gt; record &gt; field &gt; byte &gt; bit. Model data klasik meliputi:</p>
+            <ul>
+                <li><strong>Hierarchical Model:</strong> Struktur pohon (parent-child).</li>
+                <li><strong>Network Model:</strong> Struktur graf dengan relasi many-to-many.</li>
+                <li><strong>Relational Model:</strong> Basis data disusun dalam tabel dengan relasi melalui kunci (paling umum digunakan saat ini).</li>
+            </ul>
+
+            <h4>a. Masalah pada Database Tradisional</h4>
+            <ul>
+                <li>Duplikasi data dan inkonsistensi.</li>
+                <li>Sulit mengakses data yang terpisah.</li>
+                <li>Masalah keamanan dan fleksibilitas terbatas.</li>
+            </ul>
+
+            <h4>b. Manfaat Organisasi Data Modern</h4>
+            <ul>
+                <li>Kecepatan akses dan kemudahan penggunaan.</li>
+                <li>Peningkatan efisiensi operasional.</li>
+                <li>Akses simultan untuk banyak pengguna.</li>
+                <li>Keamanan dan akurasi data yang lebih baik.</li>
+            </ul>
+
+            <hr>
+
+            <h2>C. SOAL LATIHAN/TUGAS</h2>
+            <ol>
+                <li>Apa definisi database yang Anda ketahui?</li>
+                <li>Sebutkan dan jelaskan sistem penyimpanan data!</li>
+                <li>Apa itu sistem pengolahan data? Beri contoh perbedaannya antara batch dan online.</li>
+                <li>Apa yang dimaksud dengan organisasi database? Jelaskan model-model organisasi data.</li>
+                <li>Sebutkan keuntungan dan kerugian penggunaan database dalam organisasi.</li>
+            </ol>
+
+            <div class="mt-4">
+                <a href="pertemuan3.html" class="btn btn-outline-secondary">Pertemuan Sebelumnya</a>
+                <a href="pertemuan5.html" class="btn btn-outline-primary">Pertemuan Selanjutnya</a>
+                <a href="index.html" class="btn btn-outline-secondary">Kembali ke Daftar Materi</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-3">
+        <div class="container text-center">
+            <p>&copy; 2023 Materi Pemrograman Web. Dibuat untuk UAS.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

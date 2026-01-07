@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Sistem Informasi Manajemen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Sistem Informasi Manajemen</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#materi">Materi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tentang">Tentang</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero bg-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4">Selamat Datang di Materi Sistem Informasi Manajemen</h1>
+                    <p class="lead">Pelajari dasar-dasar Sistem Informasi Manajemen melalui materi yang disusun berdasarkan pertemuan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="materi" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Daftar Materi Perkuliahan</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4" *ngFor="let meeting of meetings">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 1: Konsep Dasar Sistem, Informasi Manajemen dan SIM</h5>
+                            <p class="card-text">Pengenalan konsep dasar sistem informasi manajemen.</p>
+                            <a href="pertemuan1.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 2: Gambaran Umum Sistem Informasi Manajemen</h5>
+                            <p class="card-text">Gambaran umum tentang sistem informasi manajemen.</p>
+                            <a href="pertemuan2.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 3: Komponen Sistem Informasi Manajemen</h5>
+                            <p class="card-text">Komponen hardware, software, brainware, dan prosedur.</p>
+                            <a href="pertemuan3.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 4: Sistem Manajemen Database</h5>
+                            <p class="card-text">Pengertian database, media penyimpanan, dan organisasi database.</p>
+                            <a href="pertemuan4.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 5: Sistem Informasi, Organisasi, dan Strategi</h5>
+                            <p class="card-text">Hubungan antara organisasi dan sistem informasi serta strategi.</p>
+                            <a href="pertemuan5.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 6: Dimensi Sistem Informasi dan Aset Komplementer Sistem</h5>
+                            <p class="card-text">Dimensi sistem informasi dan pentingnya aset komplementer.</p>
+                            <a href="pertemuan6.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 7: Analisis Pengembangan Sistem Informasi Manajemen</h5>
+                            <p class="card-text">Analisis dan pengembangan sistem informasi manajemen.</p>
+                            <a href="pertemuan7.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 8: Sistem Informasi Menjadi Tantangan Manajemen</h5>
+                            <p class="card-text">Tantangan manajemen dalam pengembangan dan pengoperasian SI.</p>
+                            <a href="pertemuan8.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 9: Customer Relationship Management (CRM)</h5>
+                            <p class="card-text">Konsep CRM, kunci keberhasilan, dan implementasi.</p>
+                            <a href="pertemuan9.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 10: Supply Chain Management (SCM)</h5>
+                            <p class="card-text">Pengertian SCM, komponen, konsep, dan proses.</p>
+                            <a href="pertemuan10.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 11: Aplikasi E-Commerce</h5>
+                            <p class="card-text">Macam-macam aplikasi e-commerce dan persyaratan menjalankannya.</p>
+                            <a href="pertemuan11.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 12: Enterprise Resource Planning (ERP)</h5>
+                            <p class="card-text">Konsep ERP dan implementasinya dalam organisasi.</p>
+                            <a href="pertemuan12.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 13: Sistem Informasi Eksekutif(SIE)</h5>
+                            <p class="card-text">Komponen dan faktor keberhasilan sistem informasi eksekutif.</p>
+                            <a href="pertemuan13.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Pertemuan 14: Sistem Pendukung Keputusan(SPK)</h5>
+                            <p class="card-text">Konsep dan karakteristik sistem pendukung keputusan.</p>
+                            <a href="pertemuan14.html" class="btn btn-primary">Baca Materi</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="bg-primary text-white py-5">
+        <div class="container text-center">
+            <h2>Tentang Kursus</h2>
+            <p>Kursus Sistem Informasi Manajemen ini dirancang untuk memberikan pemahaman mendalam tentang sistem informasi dalam organisasi.</p>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-3">
+        <div class="container text-center">
+            <p>&copy; 2023 Materi Sistem Informasi Manajemen. Dibuat untuk UAS.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

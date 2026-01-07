@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 3: Pengenalan CSS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Pemrograman Web</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#materi">Materi</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <h1 class="mb-4">PERTEMUAN 3: KOMPONEN SISTEM INFORMASI MANAJEMEN</h1>
+
+            <h2>A. KONSEP DASAR SISTEM</h2>
+            <p>Pada pertemuan ini akan dijelaskan mengenai komponen hardware, software, brainware, dan prosedur. Setelah mempelajari materi ini, Anda diharapkan dapat memahami peran masing-masing komponen serta bagaimana mereka saling berinteraksi untuk menghasilkan informasi yang berguna bagi manajemen.</p>
+            <ol>
+                <li>Komponen Hardware.</li>
+                <li>Komponen Software.</li>
+                <li>Komponen Brainware.</li>
+                <li>Prosedur.</li>
+            </ol>
+
+            <h2>B. URAIAN MATERI</h2>
+
+            <h3>1. Pengertian Komponen Hardware</h3>
+            <p><strong>Hardware</strong> adalah komponen fisik dari sistem komputer yang dapat dilihat dan disentuh. Hardware berperan dalam empat fungsi utama: masukan (input), pemrosesan (processing), keluaran (output), dan penyimpanan (storage). Tanpa hardware, software tidak dapat dijalankan.</p>
+
+            <h4>a. Cakupan dan Contoh</h4>
+            <p>Cakupan hardware meliputi perangkat end-user (mis. keyboard, monitor), perangkat pemrosesan (CPU, motherboard), perangkat penyimpanan (HDD, SSD), dan perangkat jaringan (router, switch). Contoh spesifik: Intel/AMD CPU, Samsung SSD, HP Printer, Logitech Mouse.</p>
+
+            <h4>b. Fungsi Perangkat Keras</h4>
+            <ol>
+                <li><strong>Input:</strong> Menerima data dari pengguna atau sensor (keyboard, scanner).</li>
+                <li><strong>Processing:</strong> Mengolah data menjadi informasi (CPU, RAM).</li>
+                <li><strong>Output:</strong> Menyajikan hasil pemrosesan (monitor, printer).</li>
+                <li><strong>Storage:</strong> Menyimpan data sementara atau permanen (HDD, SSD, flashdisk).</li>
+            </ol>
+
+            <h4>c. Klasifikasi Berdasarkan Peran</h4>
+            <h5>Input Device</h5>
+            <p>Perangkat yang digunakan untuk memasukkan data, misalnya keyboard, mouse, barcode scanner, mikrofon, dan kamera.</p>
+
+            <h5>Perangkat Pemrosesan</h5>
+            <p>Perangkat yang melakukan pengolahan data, seperti CPU, RAM, GPU, dan motherboard.</p>
+
+            <h5>Perangkat Keluaran (Output)</h5>
+            <p>Perangkat yang menampilkan atau menghasilkan keluaran, seperti monitor, printer, speaker.</p>
+
+            <h5>Perangkat Penyimpanan</h5>
+            <p>Perangkat yang menyimpan data, contohnya HDD, SSD, flashdisk, dan storage jaringan (NAS).</p>
+
+            <hr>
+
+            <h3>2. Pengertian Software</h3>
+            <p><strong>Software</strong> adalah kumpulan instruksi (program) dan data yang menjalankan fungsi tertentu pada komputer. Software membuat hardware dapat melakukan tugas-tugas yang diinginkan pengguna.</p>
+
+            <h4>a. Jenis-jenis Software</h4>
+            <ul>
+                <li><strong>System Software:</strong> Sistem operasi (Windows, Linux, macOS) dan utilitas yang mengelola sumber daya komputer.</li>
+                <li><strong>Application Software:</strong> Aplikasi produktivitas (MS Office), aplikasi web (browser), aplikasi bisnis (ERP, CRM).</li>
+                <li><strong>Programming Software:</strong> Compiler, interpreter, IDE untuk membuat perangkat lunak lain.</li>
+            </ul>
+
+            <h4>b. Peran dan Contoh Fungsi</h4>
+            <p>Software bertanggung jawab untuk manajemen proses, pengaturan perangkat keras, penyajian antarmuka pengguna, dan keamanan. Contoh: sistem operasi mengelola memori dan proses; aplikasi pengolah kata membantu pembuatan dokumen.</p>
+
+            <hr>
+
+            <h3>3. Pengertian Brainware (Pengguna)</h3>
+            <p><strong>Brainware</strong> adalah sumber daya manusia yang memakai, mengelola, dan memelihara sistem informasi. Brainware memainkan peran kunci dalam desain, implementasi, dan pemeliharaan sistem informasi.</p>
+
+            <h4>a. Peran Brainware</h4>
+            <ul>
+                <li><strong>Programmer/Developer:</strong> Membuat kode dan aplikasi.</li>
+                <li><strong>System Analyst:</strong> Merancang sistem dan kebutuhan pengguna.</li>
+                <li><strong>Database Administrator:</strong> Mengelola basis data dan keamanan data.</li>
+                <li><strong>Network Engineer:</strong> Menangani infrastruktur jaringan.</li>
+                <li><strong>End User:</strong> Pengguna akhir yang memanfaatkan sistem untuk tujuan bisnis.</li>
+            </ul>
+
+            <hr>
+
+            <h3>4. Pengertian Prosedur</h3>
+            <p><strong>Prosedur</strong> adalah kebijakan, langkah-langkah kerja, dan instruksi tertulis yang menentukan bagaimana sistem digunakan dan dioperasikan. Prosedur penting untuk menjamin konsistensi, keandalan, dan keamanan operasi sistem informasi.</p>
+
+            <h4>a. Jenis Prosedur</h4>
+            <ul>
+                <li><strong>Prosedur Operasional:</strong> Cara harian menjalankan sistem (backup, login, input data).</li>
+                <li><strong>Prosedur Keamanan:</strong> Pengaturan hak akses, enkripsi, dan pengelolaan password.</li>
+                <li><strong>Prosedur Pemulihan (Recovery):</strong> Langkah-langkah untuk restore data saat terjadi kegagalan.</li>
+                <li><strong>Prosedur Pemeliharaan:</strong> Jadwal update, patching, dan perawatan hardware.</li>
+            </ul>
+
+            <hr>
+
+            <h3>Perbandingan Singkat</h3>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Komponen</th>
+                        <th>Deskripsi</th>
+                        <th>Contoh</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Hardware</td>
+                        <td>Perangkat fisik yang melakukan input, proses, output, dan storage</td>
+                        <td>CPU, Monitor, HDD</td>
+                    </tr>
+                    <tr>
+                        <td>Software</td>
+                        <td>Instruksi dan program yang menjalankan hardware</td>
+                        <td>Sistem operasi, aplikasi</td>
+                    </tr>
+                    <tr>
+                        <td>Brainware</td>
+                        <td>Orang yang merancang, mengoperasikan, dan memanfaatkan sistem</td>
+                        <td>Programmer, Administrator, End user</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <hr>
+
+            <h2>C. SOAL LATIHAN/TUGAS</h2>
+            <ol>
+                <li>Jelaskan komponen-komponen sistem informasi manajemen dan berikan contoh untuk masing-masing komponen.</li>
+                <li>Sebutkan dan jelaskan 4 fungsi utama hardware beserta contohnya.</li>
+                <li>Bandingkan perangkat lunak sistem dengan perangkat lunak aplikasi dan berikan contoh.</li>
+                <li>Jelaskan peran lima jenis brainware yang berbeda dalam pengelolaan sistem informasi.</li>
+                <li>Rancang prosedur singkat untuk backup harian data penting pada perusahaan kecil (format langkah-langkah).</li>
+            </ol>
+
+            <div class="mt-4">
+                <a href="pertemuan2.html" class="btn btn-outline-secondary">Pertemuan Sebelumnya</a>
+                <a href="pertemuan4.html" class="btn btn-outline-primary">Pertemuan Selanjutnya</a>
+                <a href="index.html" class="btn btn-outline-secondary">Kembali ke Daftar Materi</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-3">
+        <div class="container text-center">
+            <p>&copy; 2023 Materi Pemrograman Web. Dibuat untuk UAS.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

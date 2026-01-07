@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 9: AJAX dan Fetch API</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Pemrograman Web</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#materi">Materi</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <h1 class="mb-4">PERTEMUAN 9: CUSTOMER RELATIONSHIP MANAGEMENT (CRM)</h1>
+
+            <h2>A. TUJUAN PEMBELAJARAN</h2>
+            <p>Pada pertemuan ini Anda akan memahami konsep CRM, kunci keberhasilan implementasi CRM, langkah-langkah implementasi, serta manfaat penerapan CRM dalam organisasi.</p>
+            <ol>
+                <li>Menjelaskan pengertian CRM</li>
+                <li>Menjelaskan kunci keberhasilan CRM</li>
+                <li>Menguraikan langkah penerapan CRM</li>
+                <li>Menjelaskan manfaat menggunakan CRM</li>
+            </ol>
+
+            <h2>B. URAIAN MATERI</h2>
+
+            <h3>1. Pengertian Customer Relationship Management (CRM)</h3>
+            <p>CRM adalah pendekatan strategis dan sistem informasi terintegrasi yang membantu organisasi mengelola interaksi dengan pelanggan sepanjang siklus hidup pelanggan: pra-penjualan, penjualan, dan purna-jual. Tujuan utama CRM adalah meningkatkan retensi pelanggan, meningkatkan nilai pelanggan, dan mendorong profitabilitas jangka panjang melalui pemahaman perilaku dan kebutuhan pelanggan.</p>
+
+            <h4>a. Definisi menurut para ahli</h4>
+            <ul>
+                <li>Kotler & Armstrong: fokus pada pengembangan dan penyampaian produk/layanan yang memenuhi kebutuhan pelanggan.</li>
+                <li>Buttle: CRM sebagai sistem informasi terintegrasi yang mengelola pra-penjualan, penjualan, dan layanan purna-jual.</li>
+                <li>Schiffman et al.: cara membangun dan mempertahankan hubungan dengan pelanggan.</li>
+            </ul>
+
+            <hr>
+
+            <h3>2. Kunci Keberhasilan CRM</h3>
+            <p>Implementasi CRM membutuhkan integrasi tiga elemen utama: Manusia, Proses, dan Teknologi. Keberhasilan bergantung pada sinergi ketiganya.</p>
+
+            <h4>a. Manusia</h4>
+            <p>Semua pihak yang berinteraksi dengan pelanggan harus memahami tujuan CRM dan menjalankan praktik layanan yang konsisten dan profesional. Pelatihan dan budaya layanan pelanggan sangat penting.</p>
+
+            <h4>b. Proses</h4>
+            <p>Proses yang jelas dan terdokumentasi (SOP) memastikan karyawan memiliki pedoman yang konsisten dalam melayani pelanggan. Proses harus disesuaikan untuk mendukung strategi CRM—mis. alur penanganan keluhan, program loyalitas, dan segmentasi pelanggan.</p>
+
+            <h4>c. Teknologi</h4>
+            <p>Platform CRM mengintegrasikan data front-office (sales, marketing, service) dan back-office (keuangan, operasional, HR) serta saluran kontak (web, email, call center, toko fisik). Pilih teknologi yang sesuai dan lakukan pilot project sebelum roll-out penuh.</p>
+
+            <hr>
+
+            <h3>3. Implementasi CRM — Siklus dan Tahapan</h3>
+            <p>Penerapan CRM dapat dibagi menjadi empat fase utama: Identifikasi, Akuisisi, Retensi (loyalitas), dan Pengembangan pelanggan.</p>
+
+            <h4>a. Identifikasi Pelanggan</h4>
+            <p>Definisikan profil pelanggan target secara rinci untuk membuat kampanye pemasaran yang efektif dan efisien. Gunakan data demografis, perilaku, dan riwayat transaksi.</p>
+
+            <h4>b. Akuisisi Pelanggan</h4>
+            <p>Strategi akuisisi mengarah pada konversi calon pelanggan menjadi pelanggan pertama: promosi, uji coba produk, diskon pembelian pertama, dan pelatihan tenaga penjual.</p>
+
+            <h4>c. Loyalitas/Retensi Pelanggan</h4>
+            <p>Program purna jual, layanan berkualitas, dan program loyalitas dibangun untuk mempertahankan pelanggan dan meningkatkan frekuensi transaksi.</p>
+
+            <h4>d. Pengembangan Pelanggan</h4>
+            <p>Pelanggan setia dapat dikembangkan melalui cross-sell, up-sell, dan program rujukan; berikan insentif yang tepat untuk mendorong pertumbuhan nilai pelanggan.</p>
+
+            <hr>
+
+            <h3>4. Strategi CRM — Proses Multifungsi</h3>
+            <ol>
+                <li>Pengembangan strategi: menetapkan tujuan CRM yang sejalan dengan strategi bisnis.</li>
+                <li>Penciptaan nilai: merancang program yang mengubah strategi menjadi penawaran bernilai tambah.</li>
+                <li>Integrasi multichannel: memastikan pengalaman pelanggan konsisten di semua saluran.</li>
+                <li>Manajemen informasi: mengumpulkan dan menyatukan data pelanggan di semua touchpoint.</li>
+                <li>Penilaian kinerja: mengukur ROI dan KPI CRM (retensi, CLV, conversion rate).</li>
+            </ol>
+
+            <hr>
+
+            <h3>5. Manfaat Menggunakan CRM</h3>
+            <ul>
+                <li><strong>Loyalitas Pelanggan:</strong> mengefektifkan pelayanan dan interaksi pelanggan di seluruh channel.</li>
+                <li><strong>Penghematan Biaya:</strong> otomasi pemasaran dan layanan menurunkan biaya operasional.</li>
+                <li><strong>Peningkatan Efisiensi Operasional:</strong> proses otomatis mengurangi kesalahan dan beban kerja administratif.</li>
+                <li><strong>Efisiensi Waktu:</strong> akses data pelanggan yang cepat meningkatkan kecepatan layanan dan penjualan.</li>
+                <li><strong>Peningkatan Pendapatan:</strong> kemampuan cross-sell, up-sell, dan penjualan global lewat kanal online.</li>
+            </ul>
+
+            <hr>
+
+            <h2>C. SOAL LATIHAN / TUGAS</h2>
+            <ol>
+                <li>Apa yang dimaksud dengan Manajemen Hubungan Pelanggan (CRM)?</li>
+                <li>Sebutkan pengertian CRM menurut para ahli!</li>
+                <li>Apa saja kunci sukses dari CRM?</li>
+                <li>Jelaskan proses penerapan CRM!</li>
+                <li>Apa keuntungan menggunakan CRM?</li>
+            </ol>
+
+            <div class="mt-4">
+                <a href="pertemuan8.html" class="btn btn-outline-secondary">Pertemuan Sebelumnya</a>
+                <a href="pertemuan10.html" class="btn btn-outline-primary">Pertemuan Selanjutnya</a>
+                <a href="index.html" class="btn btn-outline-secondary">Kembali ke Daftar Materi</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-3">
+        <div class="container text-center">
+            <p>&copy; 2023 Materi Pemrograman Web. Dibuat untuk UAS.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

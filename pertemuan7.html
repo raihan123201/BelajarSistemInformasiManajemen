@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 7: DOM Manipulation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Pemrograman Web</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#materi">Materi</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <h1 class="mb-4">PERTEMUAN 7: ANALISIS PENGEMBANGAN SISTEM INFORMASI MANAJEMEN</h1>
+
+            <h2>A. TUJUAN PEMBELAJARAN</h2>
+            <p>Pada pertemuan ini akan dijelaskan mengenai analisis pengembangan sistem informasi manajemen. Anda harus mampu menganalisis kebutuhan, proses, dan tahapan pengembangan sistem informasi manajemen.</p>
+
+            <h2>B. URAIAN MATERI</h2>
+
+            <h3>1. Analisis Sistem Informasi</h3>
+            <p>Analisis sistem dimulai dengan diagnosis yang meliputi investigasi awal dan penilaian kondisi saat ini. Tujuannya adalah mengidentifikasi masalah dan peluang perbaikan sehingga solusi sistem dapat dirancang secara tepat.</p>
+            <p>Langkah analisis menurut Hartono (2017):</p>
+            <ol>
+                <li><strong>Identify</strong> — Identifikasi masalah dan kebutuhan.</li>
+                <li><strong>Understand</strong> — Memahami fungsi dan proses sistem yang ada.</li>
+                <li><strong>Analyze</strong> — Analisis akar masalah dan opsi solusi.</li>
+                <li><strong>Report</strong> — Menyusun laporan hasil analisis dan rekomendasi.</li>
+            </ol>
+
+            <h3>2. Tujuan Analisa Sistem Informasi</h3>
+            <ul>
+                <li>Menentukan kelemahan proses bisnis pada sistem lama.</li>
+                <li>Mengevaluasi kelayakan kebutuhan sistem baru (feasibility).</li>
+            </ul>
+
+            <h3>3. Analisis dan Pengembangan Sistem — Lima Tahapan</h3>
+            <ol>
+                <li><strong>Perencanaan Sistem:</strong> Menetapkan ruang lingkup, tujuan, dan prioritas proyek.</li>
+                <li><strong>Analisis Sistem:</strong> Mengumpulkan kebutuhan, memodelkan proses, dan menganalisis alternatif solusi.</li>
+                <li><strong>Perancangan Sistem:</strong> Mendesain arsitektur data, antarmuka, dan proses baru.</li>
+                <li><strong>Penerapan Sistem:</strong> Pengujian, pelatihan, dan implementasi di lingkungan produksi.</li>
+                <li><strong>Penggunaan & Pemeliharaan:</strong> Operasionalisasi, monitoring, dan perbaikan berkelanjutan.</li>
+            </ol>
+
+            <h3>4. Jenis Informasi dan Bentuknya</h3>
+            <p>Informasi dalam organisasi dapat berupa:</p>
+            <ul>
+                <li><strong>Informasi Substantif:</strong> Berkaitan langsung dengan tujuan utama organisasi (mis. data produksi).</li>
+                <li><strong>Informasi Fasilitatif:</strong> Mendukung kegiatan pendukung organisasi (mis. keuangan, SDM).</li>
+            </ul>
+
+            <h4>Bentuk Informasi</h4>
+            <ul>
+                <li>Deskriptif: Laporan, narasi, catatan.</li>
+                <li>Numerik/Tabular: Saldo, faktur, daftar penjualan.</li>
+                <li>Gambar/Diagram: Gambar teknis, diagram alir.</li>
+                <li>Model: Simulasi, model prediktif untuk pengambilan keputusan.</li>
+                <li>Statistik: Grafik, tabel analisis statistik.</li>
+                <li>Multimedia: Video, audio, animasi.</li>
+                <li>Simulasi/Model Interaktif: Simulator (mis. pelatihan pilot).</li>
+            </ul>
+
+            <h3>5. Struktur dan Keluaran Informasi</h3>
+            <p>Informasi adalah data yang diolah sehingga berguna bagi pengguna (Gordon B. Davis). Keluaran informasi umumnya berupa laporan (periodik, atas permintaan, pengecualian, khusus, prediktif) atau respons kueri interaktif.</p>
+
+            <h4>Jenis Laporan</h4>
+            <ol>
+                <li>Periodic Report (laporan berkala): harian, mingguan, bulanan (contoh: laporan penjualan, gaji).</li>
+                <li>Ad-hoc Report (laporan atas permintaan): dibuat ketika dibutuhkan.</li>
+                <li>Exception Report (laporan pengecualian): otomatis saat terjadi kondisi yang menyimpang dari normal.</li>
+                <li>Special Report (laporan khusus): laporan mendalam sesuai permintaan manajerial.</li>
+                <li>Predictive Report (laporan prediktif): menggunakan analitik untuk memperkirakan kondisi masa depan.</li>
+            </ol>
+
+            <h3>6. Tingkat Informasi</h3>
+            <p>Informasi dikategorikan menurut tingkat manajerial:</p>
+            <ul>
+                <li>Informasi untuk manajer lini bawah (operasional).</li>
+                <li>Informasi untuk manajer menengah (taktis).</li>
+                <li>Informasi untuk manajer puncak (strategis).</li>
+            </ul>
+
+            <h4>Contoh</h4>
+            <ul>
+                <li>Operasional: laporan harian produksi.</li>
+                <li>Taktis: laporan bulanan kinerja departemen.</li>
+                <li>Strategis: ringkasan kuartalan untuk dewan direksi.</li>
+            </ul>
+
+            <hr>
+
+            <h3>7. Nilai Informasi — Kriteria</h3>
+            <p>Nilai informasi ditentukan oleh beberapa kriteria: akurasi, ketepatan waktu, kelengkapan, ringkasan, dan relevansi. Informasi yang memenuhi kelima kriteria ini akan sangat membantu pengambilan keputusan.</p>
+
+            <h3>8. Komunikasi dan Penyebaran Informasi</h3>
+            <p>Informasi disebarkan melalui berbagai saluran: rapat, laporan, alur informasi vertikal/horizontal, email, telekonferensi, dan AV (audio-visual). Komunikasi internal dan eksternal harus diatur untuk memastikan pesan sampai tepat sasaran.</p>
+
+            <h3>9. Penyimpanan, Pemulihan, dan Reproduksi Informasi</h3>
+            <p>Informasi harus disimpan secara aman (arsip kertas, AVA, atau media digital). Sistem harus menyediakan mekanisme pemulihan (backup, DRP) dan cara reproduksi untuk distribusi dokumen.</p>
+
+            <hr>
+
+            <h3>10. Tahapan Analisis & Pengembangan — Rangkuman Proses</h3>
+            <ol>
+                <li>Identifikasi kebutuhan dan masalah utama.</li>
+                <li>Studi kelayakan (teknis, ekonomi, operasional, hukum, jadwal).</li>
+                <li>Pemodelan proses dan dokumen kebutuhan sistem.
+                </li>
+                <li>Perancangan teknis dan antarmuka pengguna.
+                </li>
+                <li>Pengujian sistem (unit, integrasi, user acceptance testing).</li>
+                <li>Implementasi dan pelatihan pengguna.</li>
+                <li>Pemeliharaan dan evaluasi berkelanjutan.</li>
+            </ol>
+
+            <hr>
+
+            <h2>C. SOAL LATIHAN / TUGAS</h2>
+            <ol>
+                <li>Jelaskan langkah-langkah dasar analisis dan pengembangan sistem informasi manajemen!</li>
+                <li>Apa saja yang dibutuhkan sebelum melakukan analisis?</li>
+                <li>Jelaskan tahapan pengembangan sistem informasi manajemen!</li>
+                <li>Bagaimana informasi itu didapat, diolah dan dilaporkan?</li>
+                <li>Jelaskan tingkatan informasi manajemen!</li>
+            </ol>
+
+            <div class="mt-4">
+                <a href="pertemuan6.html" class="btn btn-outline-secondary">Pertemuan Sebelumnya</a>
+                <a href="pertemuan8.html" class="btn btn-outline-primary">Pertemuan Selanjutnya</a>
+                <a href="index.html" class="btn btn-outline-secondary">Kembali ke Daftar Materi</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-3">
+        <div class="container text-center">
+            <p>&copy; 2023 Materi Pemrograman Web. Dibuat untuk UAS.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

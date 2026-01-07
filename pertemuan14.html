@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 14: Sistem Pendukung Keputusan(SPK)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Pemrograman Web</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#materi">Materi</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <h1 class="mb-4">Pertemuan 14: Sistem Pendukung Keputusan(SPK)</h1>
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2>A. TUJUAN PEMBELAJARAN</h2>
+                    <p>Pada pertemuan ini menjelaskan konsep dan karakteristik sistem pendukung keputusan. Mahasiswa harus mampu memahami:</p>
+                    <ol>
+                        <li>Konsep dan tujuan sistem penunjang keputusan</li>
+                        <li>Karakteristik dan kemampuan sistem penunjang keputusan</li>
+                        <li>Model sistem penunjang keputusan</li>
+                        <li>Penerapan sistem penunjang keputusan</li>
+                    </ol>
+
+                    <h2>B. URAIAN MATERI</h2>
+                    <h3>1. Konsep dan Tujuan Sistem Penunjang Keputusan</h3>
+                    <p>Biasanya, para profesional perlu memilih tindakan dari beberapa opsi. Karena organisasi tidak memiliki waktu atau sumber daya untuk meneliti dan mengasimilasi data dan laporan yang panjang dan terperinci, mereka sering kali membuat sistem informasi yang dirancang khusus untuk memfasilitasi pengambilan keputusan. Sistem ini disebut DSS. Meskipun DSS mengandalkan model dan rumus untuk membuat ringkasan atau jumlah solusi individual, sistem yang disesuaikan mengandalkan teknologi terbaru untuk mendukung proses berbasis pengetahuan..</p>
+                    <p>Sistem pendukung keputusan membantu Anda menemukan solusi terbaik dan menjawab pertanyaan "Bagaimana jika?". Contoh: “Bagaimana jika kita membeli bahan baku dari luar negeri? Bagaimana jika kita menggabungkan simpanan kita? Berapa banyak pembeli pertama kali datang dari situs media sosial kita? Pertanyaan-pertanyaan ini mencari jawaban seperti: "Inilah bagaimana tindakan ini memengaruhi pendapatan, pangsa pasar, atau biaya kami." DSS diprogram untuk memproses data mentah, membuat perbandingan, dan membuat wawasan untuk membantu para profesional menemukan opsi investasi keuangan terbaik. Seperti kebijakan pemasaran, persetujuan pinjaman, dan lain-lain. Akan tetapi, penting untuk dipahami bahwa DSS hanyalah alat bantu pengambilan keputusan dan bukan pilihan mutlak dalam pengambilan keputusan oleh manusia.</p>
+                    <p>Banyak lingkungan tidak cukup terstruktur untuk memungkinkan sistem informasi menggunakan data untuk memberikan respons terbaik. Misalnya, manajemen portofolio dilakukan di lingkungan yang sangat tidak pasti. Tidak ada metode tunggal untuk menentukan portofolio mana yang terbaik, yaitu yang menghasilkan pengembalian terbaik. Kesehatan adalah lingkungan lain yang tidak teratur. Ada banyak cara untuk mendiagnosis pasien berdasarkan gejala. Faktanya, pasien dengan gejala tertentu dapat menerima diagnosis berbeda sebanyak jumlah dokter yang mereka kunjungi.</p>
+                    <p>Penggunaan mempertahankan pengetahuan pensiunan spesialis dan menghemat banyak biaya untuk mempekerjakan spesialis. Setelah mengumpulkan pengetahuan ahli dan membuat aplikasi, Anda dapat mendistribusikan aplikasi dan menggunakannya berulang kali. Pengalaman program hadir dalam bentuk basis pengetahuan yang terdiri dari fakta dan hubungan faktual.</p>
+
+                    <h3>2. Komponen SPK</h3>
+                    <ol type="a">
+                        <li>Sistem manajemen model</li>
+                        <p>Sistem manajemen model menyimpan model yang dapat digunakan manager untuk membuat keputusan. Model digunakan untuk membuat keputusan tentang kesehatan keuangan organisasi dan memprediksi permintaan untuk suatu produk atau layanan.</p>
+                        <li>User Interface (UI)</li>
+                        <p>User Interface atau antarmuka pengguna mencakup alat yang membantu pengguna akhir SPK menavigasi / mengarahkan sistem.</p>
+                        <li>Basis pengetahuan dan database</li>
+                        <p>Basis pengetahuan berisi informasi dari bagian internal (informasi yang dikumpulkan dalam sistem transaksi) dan bagian eksternal (berita dan database online).</p>
+                    </ol>
+
+                    <h3>3. Tujuan SPK</h3>
+                    <p>Tujuan dari penggunaan sistem penunjang keputusan di antaranya:</p>
+                    <ol type="a">
+                        <li>Membantu manajemen dalam memuat keputusan untuk memecahkan masalah semi terstruktur</li>
+                        <li>Membantu dalam proses penilaian terhadap keputusan yang di ambil dalam memecahkan masalah bukan untuk menggantikan manager atau menajemennya.</li>
+                        <li>Membantu manager dalam membuat keputusan yang lebih efektif dan efisien</li>
+                    </ol>
+
+                    <h3>4. Kriteria</h3>
+                    <p>Dalam mendesain sistem dan evaluasi sistem penunjang keputusan kita perlu melakukan penyaringan dan pemeriksaan mendalam berdasarkan spesifikasi dan kriteria yang telah ditentukan:</p>
+                    <ol type="a">
+                        <li>Jumlah biaya, desain dukungan dan instalasi harus di lakukan secara terpisah dan secara keseluruhan.</li>
+                        <li>Apakah “paket” tersebut sesuai dengan kebutuhan perusahaan?</li>
+                        <li>Apa saja persyaratan perangkat keras dan perangkat luak yang dibutuhkan?</li>
+                    </ol>
+
+                    <h3>5. Karakteristik dan kemampuan sistem penunjang keputusan</h3>
+                    <h4>a. Karakteristik SPK</h4>
+                    <ol>
+                        <li>Interaktif, SPK secara interaktif dilengkapi dengan antarmuka pengguna komunikasi yang dengannya pengguna dapat dengan cepat mengakses data dan mendapatkan informasi yang mereka butuhkan.</li>
+                        <li>Fleksibel, SPK memiliki variabel input sebanyak mungkin, dapat diproses yang menghasilkan output dan menyediakan opsi alteratif menurut pengguna.</li>
+                        <li>Kualitas data, SPK memiliki kemampuan untuk menerima data subjektif kuantitatif dari pengguna sebagai masukan untuk pengolahan data.</li>
+                        <li>Spesialis SPK mencakup prosedur yang dirancang berdasarkan formula formal atau serangkaian prosedur yang ditujukan untuk pengalaman individu atau kelompok dalam memecahkan masalah yang berkaitan dengan fenomena tertentu.</li>
+                    </ol>
+                    <h4>b. Kemampuan SPK</h4>
+                    <p>Sistem Pendukung Keputusan (SPK) adalah sistem informasi interaktif yang membantu pengambil keputusan untuk memecahkan masalah yang tidak terorganisir, menyediakan model analitis dan akses ke database. Sistem ini dirancang untuk mendukung pengambilan keputusan, bukan pengambilan keputusan. Ciri khas SPK adalah fleksibilitas. SPK mudah dikembangkan jika alat pengguna tersedia untuk tujuan itu. Di sisi lain, SPK yang terstruktur untuk seluruh perusahaan harus dikembangkan melalui proses yang terstruktur dan disiplin. Semua SPK harus mudah digunakan. SPK diperkenalkan pada 1970-an dan diminati secara luas pada 1980-an. Awalnya berjalan terutama pada main frame, mereka dilihat sebagai tahapan dalam pengembangan Sistem informasi manajemen, yang pada saat itu merupakan tempat penyimpanan data perusahaan yang relatif kaku. Dalam lingkungan ini, SPK adalah program berkualitas tinggi yang diperuntukkan bagi individu dan keputusan manajemen puncak.</p>
+                    <p>Untuk keputusan terstruktur, memungkinkan dan diinginkan untuk mengembangkan program komputer yang mengumpulkan dan menggabungkan data untuk membuat prosesnya sangat konsisten. Namun, karena pilihan ini biasanya rutin dan dapat diprediksi, SPK umumnya tidak diperlukan untuk keputusan yang sangat terstruktur. Sebaliknya, ada banyak jenis perangkat otomatis yang dapat mengambil keputusan berdasarkan kriteria yang telah ditentukan sebelumnya. Bidang utama SPK adalah dukungan keputusan karena semi-terstruktur, karena elemen-elemen proses pengambilan keputusan sering kali membutuhkan banyak dukungan pengembang Teknologi informasi. SPK juga digunakan untuk membantu para pengambil keputusan yang berjuang dengan masalah yang tidak terorganisir dan sering kali membangun dasar yang diperlukan untuk mengakses data. Dimungkinkan untuk membuat keputusan untuk memecahkan masalah yang tidak terorganisir, tetapi dalam area terbatas. Ada dua metode utama analisis SPK:</p>
+                    <ol>
+                        <li>Bagaimana jika modul melibatkan pembuatan solusi untuk solusi menggunakan sistem informasi (biasanya sistem pendukung keputusan) dan</li>
+                        <li>pencari tujuan menentukan konten elemen yang diperlukan untuk mencapai tujuan yang ditentukan (misalnya, biasanya dengan sistem pendukung keputusan).</li>
+                    </ol>
+                    <p>Data adalah inti dari sistem pengambilan keputusan. Melalui empat karakteristik pendukung keputusan ini, Anda dapat mengubah data Anda menjadi keputusan. penggunaan SPK dalam proses pengambilan keputusan</p>
+                    <ol>
+                        <li>Pengumpulan data</li>
+                        <p>sistem harus mengumpulkan data. Contoh terkenal dari sistem pendukung keputusan adalah laporan cuaca harian. Ini adalah sistem yang mengumpulkan informasi suhu dari seluruh dunia. Dengan menggunakan berbagai alat untuk mengumpulkan pengukuran, seperti suhu. Pengukur ini akan menjadi bagian dari sistem pendukung keputusan berskala besar yang akan menguntungkan semua orang yang tertarik dengan cuaca. Agar sistem pendukung keputusan berguna, pertama-tama harus mengumpulkan data yang relevan dengan keputusan Anda.</p>
+                        <li>Manajemen data</li>
+                        <p>Setelah memiliki data, Anda perlu mengelolanya. Pertama-tama, ini berarti menyimpannya di suatu tempat. Misalnya, semua bacaan dari termometer harus disimpan agar dapat dideteksi. Ini biasanya berarti semacam database. Sistem pendukung keputusan juga memiliki cara untuk mengelola data yang dikumpulkannya.</p>
+                        <li>Penyajian data</li>
+                        <p>Penyajian data mengacu pada bagaimana Anda mendistribusikan informasi Anda kepada orang-orang. Ini adalah antarmuka dan interaksi antara data dan pengguna. Ini adalah antarmuka pengguna, tata letak, kolom, atau diagram dan lain-lain. Cara suatu sistem menyajikan informasi dapat membuat perbedaan dalam kegunaan sistem pendukung keputusan. Sama seperti di cuaca sedang, Anda dapat mewakili hari terakhir dengan menggunakan simbol matahari atau kepingan salju. Dengan cara ini, Anda langsung tahu seperti apa hari itu.</p>
+                    </ol>
+
+                    <h3>6. Model sistem penunjang keputusan</h3>
+                    <p>Model sistem pendukung keputusan dikategorikan dalam tujuh model, yaitu</p>
+                    <ol type="a">
+                        <li>Model pengoptimalan untuk masalah dengan opsi yang relatif sedikit</li>
+                        <ol>
+                            <li>Model ini akan mencari solusi terbaik di antara banyak opsi lainnya.</li>
+                            <li>Teknik pemecahan masalah ini antara lain menggunakan tabel atau pohon keputusan.</li>
+                        </ol>
+                        <li>Model optimasi dengan algoritma</li>
+                        <ol>
+                            <li>Model ini akan mencari solusi terbaik di antara banyak opsi lainnya.</li>
+                            <li>Teknik pemecahan masalah ini antara lain menggunakan tabel atau pohon keputusan.</li>
+                            <li>Proses pencarian dilakukan selangkah demi selangkah.</li>
+                            <li>Metode untuk menyelesaikan masalah tersebut antara lain menggunakan pemrograman linier atau model matematika lainnya, atau menggunakan model jaringan</li>
+                        </ol>
+                        <li>Model optimasi dengan rumus analitik</li>
+                        <ol>
+                            <li>Model ini akan mencari solusi dalam satu langkah dengan menggunakan rumus tertentu.</li>
+                            <li>Model ini sering ditemukan pada masalah inventori. Contoh: SAW, WP, Topsis.</li>
+                        </ol>
+                        <li>Model simulasi</li>
+                        <ol>
+                            <li>Model ini akan mencari solusi yang cukup baik atau solusi terbaik untuk opsi lain yang akan diuji dalam studi ini.</li>
+                            <li>Model ini terutama digunakan untuk berbagai jenis simulasi.</li>
+                        </ol>
+                        <li>Model heuristic</li>
+                        <ol>
+                            <li>Model ini akan mencari solusi yang masuk akal dengan seperangkat aturan.</li>
+                            <li>Model ini diwakili oleh aplikasi atau sistem aplikasi.</li>
+                        </ol>
+                        <li>Antisipasi</li>
+                        <ol>
+                            <li>Model ini akan memprediksi masa depan jika diberi skenario tertentu.</li>
+                            <li>Metode ini diwakili oleh model prediktif atau analisis Makov</li>
+                        </ol>
+                        <li>Model lainnya</li>
+                        <ol>
+                            <li>Model ini akan menyelesaikan segalanya jika standar khusus diterapkan.</li>
+                            <li>Model ini paling sering digunakan dalam model keuangan atau gagasan yang tertunda</li>
+                        </ol>
+                    </ol>
+
+                    <h3>7. Penerapan sistem penunjang keputusan</h3>
+                    <p>Dalam penerapan sistem sistem penunjang keputusan ada beberapa jenis sistem pendukung keputusan yang mesti di terapkan</p>
+                    <ol type="a">
+                        <li>Communication-driven, memungkinkan perusahaan untuk menangani proyek yang membutuhkan lebih dari satu orang untuk diselesaikan. Termasuk alat terintegrasi, seperti Microsoft SharePoint Workspace dan Google Docs.</li>
+                        <li>Model-driven, mengakses dan mengelola model keuangan, organisasi, dan statistik. Data dikumpulkan dan variabel ditentukan berdasarkan informasi yang diberikan oleh pengguna. Informasi tersebut dibuat dalam model keputusan untuk menganalisis situasi. Contoh SPK berbasis model adalah Dicodess - DSS open source.</li>
+                        <li>Knowledge-driven, memberikan solusi berbasis fakta dan ahli untuk situasi, menggunakan fakta yang tersimpan, prosedur atau struktur pengambilan keputusan interaktif, seperti diagram alur.</li>
+                        <li>Document-driven, mengelola informasi yang tidak teratur dalam berbagai format elektronik.</li>
+                        <li>Data-driven, membantu perusahaan menyimpan dan menganalisis data internal dan eksternal.</li>
+                    </ol>
+                    <p>Keuntungan dari sistem pendukung keputusan</p>
+                    <ol type="a">
+                        <li>Sistem pendukung keputusan meningkatkan kecepatan dan efisiensi pengambilan keputusan. Hal ini dimungkinkan karena SPK dapat mengumpulkan dan menganalisis data secara real time.</li>
+                        <li>Mempromosikan pelatihan dalam organisasi di mana keterampilan khusus harus dikembangkan untuk menerapkan dan mengoperasikan SPK dalam organisasi.</li>
+                        <li>Ini mengotomatiskan proses bisnis otomatis, yang berarti lebih banyak waktu manajemen dihabiskan untuk membuat keputusan</li>
+                        <li>Selain itu, meningkatkan komunikasi interpersonal dalam organisasi.</li>
+                    </ol>
+                    <p>Kekurangan dari sistem pendukung keputusan</p>
+                    <ol type="a">
+                        <li>Biaya pengembangan dan penerapan SPK adalah investasi modal yang besar, yang membuatnya kurang terjangkau untuk organisasi kecil.</li>
+                        <li>Perusahaan dapat mengembangkan SPK dependen karena diintegrasikan ke dalam proses pengambilan keputusan sehari-hari untuk meningkatkan efisiensi dan kecepatan. Namun, manager cenderung sangat mempercayai sistem, yang menghilangkan subjektivitas dari aspek pengambilan keputusan.</li>
+                        <li>SPK dapat menyebabkan kelebihan informasi, karena sistem informasi umumnya mencakup semua aspek masalah. Ini menciptakan dilema bagi pengguna akhir, karena mereka harus membuat pilihan.</li>
+                        <li>Penerapan SPK dapat menimbulkan ketakutan dan kebencian di antara karyawan dengan level yang lebih rendah. Itu karena banyak dari mereka yang tidak puas dengan teknologi baru dan takut kehilangan pekerjaan karena teknologi tersebut.</li>
+                    </ol>
+
+                    <h2>C. LATIHAN/SOAL</h2>
+                    <p>Berikan contoh dan jelaskan dari setiap jenis SPK berikut</p>
+                    <ol>
+                        <li>Communication-driven</li>
+                        <li>Model-driven</li>
+                        <li>Knowledge-driven</li>
+                        <li>Document-driven</li>
+                        <li>Data-driven</li>
+                    </ol>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5>Navigasi</h5>
+                        </div>
+                        <div class="card-body">
+                            <a href="pertemuan13.html" class="btn btn-outline-secondary mb-2">Pertemuan Sebelumnya</a>
+                            <a href="index.html" class="btn btn-outline-secondary">Kembali ke Daftar Materi</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-3">
+        <div class="container text-center">
+            <p>&copy; 2023 Materi Pemrograman Web. Dibuat untuk UAS.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
